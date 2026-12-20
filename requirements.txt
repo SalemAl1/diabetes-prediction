@@ -6,3 +6,5 @@ seaborn
 joblib
 openpyxl
 jupyter
+streamlit
+plotly

@@ -21,6 +21,7 @@ Ensembles improved on the single models only slightly, because the features carr
 ```
 diabetes-prediction/
 ├── app.ipynb                  # the full analysis (run top to bottom)
+├── app.py                                   # Streamlit web app (works on any CSV/Excel dataset)
 ├── diabetes_binary_5050split_health_indicators_BRFSS2015.csv   # original dataset
 ├── requirements.txt                         # Python dependencies
 ├── README.md
@@ -48,6 +49,23 @@ jupyter notebook app.ipynb
 ```
 
 Then choose **Kernel > Restart & Run All**. The first cell holds all imports and two settings, `FILE_PATH` and `TARGET`. To use another dataset with the same structure (numeric columns, binary target), change those two lines. The full run takes a few minutes; the slowest steps are KNN, Gradient Boosting and the hyperparameter search.
+
+## Running the web app
+
+```bash
+streamlit run app.py
+```
+
+Upload any CSV or Excel file in the sidebar. No column names are hardcoded, so the app adapts to the dataset. Pages:
+
+- **Data Explorer:** size, column types, missing values, duplicates, first and last records, statistics.
+- **Data Cleaning:** remove duplicates, fill or drop missing values, treat outliers (IQR), drop columns, with a history of every step.
+- **Visualization:** histogram, box, scatter, bar, count, pie, line and correlation heatmap, with filtering and chart download.
+- **Machine Learning:** choose the target and features, automatic preprocessing, individual and ensemble models, comparison table, confusion matrix, ROC, feature importance.
+- **Prediction:** predict from entered values or an uploaded file.
+- **Export:** cleaned data (CSV/Excel), model results, trained model, analysis report.
+
+It was tested on the diabetes dataset and on a second, different dataset (student performance, with text columns and a different target).
 
 ## Outputs
 
