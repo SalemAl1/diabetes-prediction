@@ -1,0 +1,16 @@
+Features,Model,Accuracy,Precision,Recall,F1,AUC
+all 21,Gradient Boosting,0.749,0.732,0.8,0.764,0.824
+all 21,Tuned Gradient Boosting,0.75,0.732,0.801,0.765,0.824
+all 21,Random Forest,0.746,0.728,0.797,0.761,0.82
+all 21,AdaBoost,0.746,0.738,0.777,0.757,0.82
+selected 14,Gradient Boosting,0.745,0.728,0.795,0.76,0.82
+all 21,Bagging,0.743,0.727,0.792,0.758,0.818
+all 21,Logistic Regression,0.745,0.738,0.773,0.755,0.817
+selected 14,AdaBoost,0.744,0.736,0.772,0.754,0.817
+selected 14,Random Forest,0.744,0.726,0.797,0.76,0.817
+selected 14,Logistic Regression,0.74,0.735,0.765,0.75,0.814
+selected 14,Bagging,0.739,0.725,0.786,0.754,0.814
+all 21,Decision Tree,0.725,0.711,0.773,0.741,0.798
+selected 14,Decision Tree,0.725,0.711,0.773,0.741,0.798
+all 21,KNN,0.729,0.715,0.777,0.745,0.796
+selected 14,KNN,0.727,0.711,0.779,0.744,0.795
