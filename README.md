@@ -33,7 +33,7 @@ diabetes-prediction/
 Requires Python 3.9 or newer.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/SalemAl1/diabetes-prediction.git
 cd diabetes-prediction
 python -m venv venv
 venv\Scripts\activate          # Windows
